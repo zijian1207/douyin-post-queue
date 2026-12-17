@@ -3,10 +3,10 @@
   "account": "星穹早辰",
   "status": "pending",
   "items": [
-    {"file": "seg1.mp4", "title": "焦虑谁都有，经历多了心就稳了"},
-    {"file": "seg2.mp4", "title": "熬过最难的日子，心里就不恨了"},
-    {"file": "seg3.mp4", "title": "长大后才懂，爸妈真的不容易"},
-    {"file": "seg4.mp4", "title": "二十多岁不懂事，三十多岁好好做人"},
-    {"file": "seg5.mp4", "title": "把话说开了，心里那点恨就没了"}
+    {"file": "seg1.mp4", "title": "我也焦虑，就是经历多了没那么怕了"},
+    {"file": "seg2.mp4", "title": "熬过来以后，我就不恨了"},
+    {"file": "seg3.mp4", "title": "以前总埋怨爸妈，后来才知道他们多不容易"},
+    {"file": "seg4.mp4", "title": "二十多岁我不懂事，三十多岁我想好好做人"},
+    {"file": "seg5.mp4", "title": "话说开了，恨也就没了"}
   ]
 }
